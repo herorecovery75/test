@@ -1,0 +1,5 @@
+{
+  "name": "Barber Bot - Intelligent Booking Assistant",
+  "description": "An AI-powered barber shop assistant that handles bookings for customers and provides analytical summaries for admins using Gemini.",
+  "requestFramePermissions": []
+}
